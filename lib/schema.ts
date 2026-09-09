@@ -28,6 +28,7 @@ export function organizationSchema() {
       addressCountry: SITE.address.country,
     },
     geo: { "@type": "GeoCoordinates", latitude: SITE.geo.lat, longitude: SITE.geo.lng },
+    hasMap: SITE.map,
     areaServed: [
       { "@type": "Country", name: "Узбекистан" },
       { "@type": "City", name: "Ташкент" },
@@ -40,9 +41,9 @@ export function organizationSchema() {
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "09:00",
-        closes: "18:00",
+        dayOfWeek: [...SITE.hours.days],
+        opens: SITE.hours.opens,
+        closes: SITE.hours.closes,
       },
     ],
     sameAs: SITE.social.map((s) => s.href),

@@ -93,10 +93,17 @@ export function Footer() {
                   Telegram
                 </a>
               </li>
-              <li className="text-brand-200">
-                {SITE.address.city}, {SITE.address.street}
+              <li>
+                <a
+                  href={SITE.map}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brand-200 transition-colors hover:text-white"
+                >
+                  {SITE.address.street}, {SITE.address.city}
+                </a>
               </li>
-              <li className="text-brand-200">Пн–Пт, 9:00–18:00</li>
+              <li className="text-brand-200">{SITE.hours.label}</li>
             </ul>
           </div>
         </div>

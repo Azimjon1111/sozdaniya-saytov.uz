@@ -108,7 +108,7 @@ export function LeadForm({ source = "main" }: { source?: string }) {
 
       <p className="mt-4 text-center text-[12.5px] leading-relaxed text-brand-200">
         Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.
-        Перезвоним в рабочее время: Пн–Пт, 9:00–18:00.
+        Перезвоним в рабочее время: {SITE.hours.label}.
       </p>
     </form>
   );

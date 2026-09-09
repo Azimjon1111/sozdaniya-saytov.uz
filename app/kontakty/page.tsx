@@ -60,7 +60,7 @@ export default function ContactsPage() {
                   <dt className="text-[13px] text-brand-300">Telegram</dt>
                   <dd className="mt-1">
                     <a href={SITE.telegram} target="_blank" rel="noopener noreferrer" className="display text-xl text-white transition-colors hover:text-brand-300">
-                      @innosoft_systems
+                      {SITE.telegram.replace("https://t.me/", "@")}
                     </a>
                   </dd>
                 </div>
@@ -75,8 +75,15 @@ export default function ContactsPage() {
                 <div>
                   <dt className="text-[13px] text-brand-300">Офис</dt>
                   <dd className="mt-1 text-[16px] text-white">
-                    {SITE.address.city}, {SITE.address.street}
-                    <span className="mt-1 block text-[14px] text-brand-200">Пн–Пт, 9:00–18:00</span>
+                    <a
+                      href={SITE.map}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline-grow transition-colors hover:text-brand-300"
+                    >
+                      {SITE.address.street}, {SITE.address.city} {SITE.address.postal}
+                    </a>
+                    <span className="mt-1 block text-[14px] text-brand-200">{SITE.hours.label}</span>
                   </dd>
                 </div>
                 <div>
